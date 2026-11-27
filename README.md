@@ -9,8 +9,7 @@ This repository is part of the **Reflexive Reality** research program by [Nova S
 
 | Link | Description |
 |------|-------------|
-| [Research page](https://www.novaspivack.com/research/) | Full index of all papers, programs, and Lean archives |
-| [Full abstracts](https://novaspivack.github.io/research/abstracts/#abs-b1-nems) | Complete abstract for this library's papers |
+| [Research abstracts (notice)](https://novaspivack.github.io/research/abstracts/) | Temporary notice while the public abstracts index is revised during an ongoing audit; per-record Zenodo DOIs remain the authoritative citations |
 | [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) | Citable DOI hub for the NEMS program |
 
 All results are machine-checked in Lean 4 with a zero-sorry policy on proof targets.
@@ -50,7 +49,7 @@ lake build
 
 - **[ugp-lean](https://github.com/novaspivack/ugp-lean)** — Lean 4 formalization of the Universal Generative Principle (UGP). Bridges to Paper 25 (Unified Rigidity).
 - **[transputation-lean](https://github.com/novaspivack/transputation-lean)** — Lean 4 formalization of the transputation classification theorems (Papers 76–77).
-- **NEMS papers** — The companion papers (Papers 00–92 of the NEMS Suite) are published on Zenodo. See [novaspivack.com/research](https://www.novaspivack.com/research) for the full index.
+- **NEMS papers** — The companion papers (Papers 00–92 of the NEMS Suite) are published on Zenodo. See [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) for the full index.
 - **[Complete GTE Framework](https://doi.org/10.5281/zenodo.20560550)** — Paper 48: the UGP Physics synthesis monograph that connects to the NEMS self-reference arc.
 
 ## License
